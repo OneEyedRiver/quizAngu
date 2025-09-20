@@ -1,0 +1,303 @@
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\CustomerApi.dll.config
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\CustomerApi.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\CustomerApi.pdb
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\csc.exe
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\csc.exe.config
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\csc.rsp
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\csi.exe
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\csi.exe.config
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\csi.rsp
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.AppContext.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Console.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.IO.Compression.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Net.Http.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.ValueTuple.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\vbc.exe
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\vbc.exe.config
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\vbc.rsp
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\VBCSCompiler.exe
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Antlr3.Runtime.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Newtonsoft.Json.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Net.Http.Formatting.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Helpers.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Http.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Http.WebHost.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Mvc.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Optimization.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Razor.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.WebPages.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.WebPages.Razor.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\WebGrease.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Newtonsoft.Json.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Net.Http.Formatting.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Helpers.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Http.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Http.WebHost.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Mvc.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Optimization.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.Razor.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.WebPages.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Web.WebPages.Razor.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Antlr3.Runtime.pdb
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.AssemblyReference.cache
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.CoreCompileInputs.cache
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.CopyComplete
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\obj\Debug\CustomerApi.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\obj\Debug\CustomerApi.pdb
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Dapper.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Dapper.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Erin\source\repos\CustomerApi\CustomerApi\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\CustomerApi.dll.config
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\CustomerApi.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\CustomerApi.pdb
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csc.exe
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csc.exe.config
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csc.rsp
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csi.exe
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csi.exe.config
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csi.rsp
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.AppContext.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Console.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.Compression.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Net.Http.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Net.Sockets.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.ValueTuple.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XPath.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\vbc.exe
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\vbc.exe.config
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\vbc.rsp
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\VBCSCompiler.exe
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Antlr3.Runtime.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Dapper.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Net.Http.Formatting.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Helpers.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.WebHost.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Mvc.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Optimization.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Razor.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Deployment.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Razor.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\WebGrease.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Dapper.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Net.Http.Formatting.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Helpers.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.WebHost.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Mvc.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Optimization.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Razor.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Deployment.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Razor.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Antlr3.Runtime.pdb
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.AssemblyReference.cache
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.CoreCompileInputs.cache
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.CopyComplete
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.pdb
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.Bson.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Buffers.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Memory.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Numerics.Vectors.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Cors.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.Cors.dll
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.Bson.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Buffers.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Memory.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Numerics.Vectors.xml
+C:\Users\ncba\Downloads\APIand crud with security\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.Cors.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\CustomerApi.dll.config
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\CustomerApi.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\CustomerApi.pdb
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csc.exe
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csc.exe.config
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csc.rsp
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csi.exe
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csi.exe.config
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\csi.rsp
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.AppContext.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Console.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.Compression.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Net.Http.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Net.Sockets.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.ValueTuple.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XPath.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\vbc.exe
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\vbc.exe.config
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\vbc.rsp
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\VBCSCompiler.exe
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Antlr3.Runtime.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Dapper.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.Bson.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Buffers.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Memory.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Net.Http.Formatting.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Numerics.Vectors.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Cors.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Helpers.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.Cors.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.WebHost.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Mvc.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Optimization.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Razor.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Deployment.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Razor.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\WebGrease.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Dapper.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.Bson.pdb
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Newtonsoft.Json.Bson.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Buffers.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Memory.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Net.Http.Formatting.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Numerics.Vectors.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Helpers.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.Cors.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Http.WebHost.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Mvc.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Razor.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Deployment.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.WebPages.Razor.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\System.Web.Optimization.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Antlr3.Runtime.pdb
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.AssemblyReference.cache
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.CoreCompileInputs.cache
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.csproj.CopyComplete
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.dll
+C:\Users\ncba\Desktop\quizAngu\APIand crud with security\CustomerApi\CustomerApi\obj\Debug\CustomerApi.pdb
